@@ -1,18 +1,15 @@
 # vsl-finger-spelling
 
 A ReactJS website about American Sign Language detection and translate them into Vietnamese
-
+The data were used in this projet is the dataset Google - American Sign Language Fingerspelling Recognition(160gb) on kaggle
 How to use this repo:
 1. Training model detection:
 - Install some necessary library if your kaggle version is different such as mediapipe or tensorflow
-- Open data-preparation-fs.ipynb and add data from kaggle to input (160Gb data) to create folds for training
+- Open data-preparation-fs.ipynb and add data from kaggle to input to create folds for training
 - Using data were created and training in file fingerspellingtrain.ipynb to get model.tlite output. In case you don't want to waste time for training, I have placed the model output in the backend folder
 2. Deploy and demo:
 - Install some necessary library: flask, tensorflow, opencv, mediapipe and React + Vite.
-- Run in terminal :
-  + cd frontend
-  + npm run dev
-- Open the url in terminal and testing
+- Start the website and testing
 
 Description about file in backend:
 - api.py: using redirect web
